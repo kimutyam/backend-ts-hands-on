@@ -64,7 +64,7 @@
     "eslint-plugin-simple-import-sort": "14.0.0",
     "rimraf": "6.1.7",
     "tsx": "4.23.18",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite-tsconfig-paths": "6.1.1",
     "vitest": "4.1.12"
   }
